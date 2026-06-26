@@ -1,0 +1,8 @@
+.swiper-slide-active {
+  transform: translateY(-12px);
+  transition: 0.3s;
+}
+
+.swiper-slide {
+  transition: 0.3s;
+}
