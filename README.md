@@ -8,9 +8,8 @@ A simple and responsive **Image Slider** built using **React**, **Vite**, **Tail
 
 Add your project screenshot inside the **public** folder.
 
-```md
 ![Image Slider Screenshot](public/output.png)
-```
+
 
 ---
 
